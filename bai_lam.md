@@ -1,8 +1,8 @@
 # Bài làm DevOps – ShopLite
 
-Họ tên:
-Mã sinh viên:
-Lớp:
+Họ tên:Đào Trọng Trí
+Mã sinh viên:101090
+Lớp:K24-CNTT1
 Repository: https://github.com/ChongChi-hub/K24-CNTT1_DevOps_DanhGiaNangLuc
 
 ## Pha 1 (không dùng AI) – tự đánh dấu phần đã push trước mốc 1
