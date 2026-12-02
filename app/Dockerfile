@@ -17,6 +17,9 @@ RUN addgroup -S shop && adduser -S shop -G shop
 COPY --from=build /src/build/libs/shoplite.jar /app/shoplite.jar
 RUN chown shop:shop /app/shoplite.jar
 
+ARG APP_VERSION=dev
+ENV APP_VERSION=${APP_VERSION}
+
 USER shop
 EXPOSE 8080
 ENTRYPOINT ["java", "-jar", "/app/shoplite.jar"]
